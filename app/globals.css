@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+  
+  --color-luxury-bg: #FDFCF8;
+  --color-luxury-black: #1A1A1A;
+  --color-luxury-gold: #C5A059;
+  --color-luxury-muted: #F1EEE6;
+  --color-luxury-accent: #E8E4D9;
+  
+  --radius-luxury: 2rem;
+  
+  --shadow-luxury: 0 20px 40px rgba(0,0,0,0.06);
+}
+
+@layer base {
+  body {
+    background-color: #FDFCF8;
+    color: #1A1A1A;
+  }
+}
+
+.font-serif {
+  font-family: var(--font-playfair);
+}
+
+.font-sans {
+  font-family: var(--font-manrope);
+}
+
+.luxury-shadow {
+  box-shadow: var(--shadow-luxury);
+}

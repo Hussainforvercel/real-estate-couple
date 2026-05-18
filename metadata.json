@@ -1,0 +1,6 @@
+{
+  "name": "Real Estate Couple Dubai",
+  "description": "Cinematic ultra-modern luxury real estate in Dubai by Oday & Yasmeen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
